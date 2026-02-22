@@ -2,7 +2,7 @@ require_relative 'lib/json_ld_signatures/version'
 
 Gem::Specification.new do |spec|
   spec.name     = 'json_ld_signatures'
-  spec.version  = JsonLdSignatures::VERSION
+  spec.version  = JSONLDSignatures::VERSION
   spec.authors  = ['Shane Becker']
   spec.email    = ['veganstraightedge@gmail.com']
   spec.homepage = 'https://github.com/xoengineering/json_ld_signatures'

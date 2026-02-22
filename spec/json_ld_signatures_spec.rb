@@ -1,4 +1,4 @@
-RSpec.describe JsonLdSignatures do
+RSpec.describe JSONLDSignatures do
   it 'has a version number' do
     expect(described_class::VERSION).not_to be_nil
   end
