@@ -60,6 +60,8 @@ Implements the RsaSignature2017 Linked Data Signature algorithm:
 
 JSON-LD contexts for `https://w3id.org/security/v1` and `https://w3id.org/identity/v1`
 are preloaded to avoid network fetches.
+Common contexts like `https://www.w3.org/ns/activitystreams` are preloaded by
+[json-ld-preloaded](https://github.com/ruby-rdf/json-ld-preloaded).
 
 ## Development
 
