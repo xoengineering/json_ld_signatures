@@ -1,8 +1,12 @@
 require 'json/ld'
+require 'json/ld/preloaded'
 
 module JSONLDSignatures
   # Preloads W3C security and identity JSON-LD contexts into the json-ld gem's
   # context cache. This avoids network fetches during canonicalization.
+  #
+  # Common contexts (ActivityStreams, schema.org, etc.) are preloaded by the
+  # json-ld-preloaded gem.
   #
   # Contexts are registered for both http:// and https:// variants.
   module ContextLoader

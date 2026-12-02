@@ -36,7 +36,8 @@ Gem::Specification.new do |spec|
   spec.require_paths = ['lib']
 
   # Runtime dependencies
-  spec.add_dependency 'base64',        '~> 0.3'
-  spec.add_dependency 'json-ld',       '~> 3.3'
-  spec.add_dependency 'rdf-normalize', '~> 0.7'
+  spec.add_dependency 'base64',            '~> 0.3'
+  spec.add_dependency 'json-ld',           '~> 3.3'
+  spec.add_dependency 'json-ld-preloaded', '~> 3.3'
+  spec.add_dependency 'rdf-normalize',     '~> 0.7'
 end

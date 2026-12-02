@@ -52,6 +52,22 @@ RSpec.describe JSONLDSignatures::Canonicalizer do
       expect(result).to include('http://purl.org/dc/terms/creator')
     end
 
+    it 'works with the ActivityStreams context' do
+      doc = {
+        '@context' => 'https://www.w3.org/ns/activitystreams',
+        'type'     => 'Note',
+        'content'  => 'Hello!'
+      }
+
+      result = described_class.canonicalize(doc)
+
+      expect(result).to include('https://www.w3.org/ns/activitystreams#content')
+    end
+
+    it 'preloads the ActivityStreams context instead of fetching it' do
+      expect(JSON::LD::Context::PRELOADED).to have_key('https://www.w3.org/ns/activitystreams')
+    end
+
     it 'raises CanonicalizationError for unknown contexts' do
       doc = {
         '@context' => 'https://example.com/unknown-context',
